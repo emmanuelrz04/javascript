@@ -19,7 +19,15 @@
 
     <p>Aprendendo a usar <strong>DOM</strong> em javascript</p>
     <script>
+        let pergunta = Number(window.prompt("Digite um número"));
+        if(pergunta === 1){
+            window.document.write("Olá mundoo");
+        }
+        
+        let p1 = window.document.getElementsByTagName('p')[0];
+        window.document.write(p1.innerText);
 
+        
     </script>
 </body>
 </html>
