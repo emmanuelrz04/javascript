@@ -1,5 +1,7 @@
 
 
-let dobrar = function(n){
-    return n * 2;
+let somar = function(a , b){
+    return a + b;
 }
+
+console.log(somar(2,2));
