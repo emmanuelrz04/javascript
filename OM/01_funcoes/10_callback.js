@@ -4,13 +4,14 @@ Crie uma função chamada executarDuasVezes que recebe uma função como argumen
 Depois, use executarDuasVezes passando um callback que mostre "Oi!" no console.
 */
 
-let executarDuasVezes = function(gesto){
-    gesto();
-    gesto()
+function executarTresVezes(acao){
+    acao();
+    acao();
+    acao();
 }
 
-executarDuasVezes(function(){
-    console.log("oi")
+executarTresVezes(function(){
+    console.log("oi");
 });
 
 /*
