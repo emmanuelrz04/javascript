@@ -36,10 +36,10 @@ let heightJohn = 1.95;
 let BMIMark = massMark / (heightMark * heightMark);
 let BMIJohn = massJohn / (heightJohn * heightJohn);
 
-console.log("Mark IMC:")
+console.log("Mark BMI:")
 console.log(BMIMark);
 console.log("---")
-console.log("John IMC:")
+console.log("John BMI:")
 console.log(BMIJohn);
 
 let markHigherBMI
