@@ -4,4 +4,10 @@ O includes() serve para verificar se um item existe dentro de um array (ou strin
 
 let nomes = ["Emmanuel","Ricardo","Ana"];
 
-nomes.includes("Emmanuel");
+//ELE PROCURA PELO ELEMENTO DO ARRAY
+if(nomes.includes("Emmanuel") == true){
+    console.log("É real");
+}
+else{
+    console.log("Não é real");
+}
