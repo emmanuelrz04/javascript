@@ -1,7 +1,7 @@
 /*
 O QUE É MUTAÇÃO?
 
-
+Mutação é alterar um objeto ou array diretamente, no lugar — em vez de criar uma cópia nova com as mudanças.
 */
 
 let usuarios = [
