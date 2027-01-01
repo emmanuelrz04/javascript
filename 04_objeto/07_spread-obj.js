@@ -28,4 +28,9 @@ console.log("----------")
 //Juntar objetos
 
 let dadosPessoais = {nome:"Emmanuel",idade:22}
-let dadosContato = {}
+let dadosContato = {email:"Emmanuel@gmail.com",telefone:1234}
+
+let usuarioCompleto = {...dadosPessoais, ...dadosContato}
+
+console.log("Juntando objetos:")
+console.log(usuarioCompleto)
